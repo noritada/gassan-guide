@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% set section = get_section(path="blog/gassan-ski/_index.md") %}
+<div class="page">
+    <aside class="sidebar">
+        <ul>
+        {% for p in section.subsections %}
+            {% set subsection = get_section(path=p) %}
+            <li>
+                <span class="sidebar_section_title">{{ subsection.title }}</span>
+                <ul>
+                    {% for page in subsection.pages %}
+                        <li class="{% if current_path == page.path %}active{% endif %}">
+                            <a href="{{page.permalink}}">{{page.title}}</a>
+                        </li>
+                    {% endfor %}
+                </ul>
+            </li>
+        {% endfor %}
+        </ul>
+    </aside>
+    <div class="page_content">
+        {% block page_content %}
+        {% endblock page_content %}
+    </div>
+</div>
+{% endblock content %}
