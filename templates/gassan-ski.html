@@ -23,6 +23,16 @@
     <div class="page_content">
         {% block page_content %}
         {% endblock page_content %}
+        {% if page.lower or page.higher %}
+            <nav class="pagination">
+                {% if page.lower %}
+                    <a class="button prev" href="{{ page.lower.permalink }}" title="{{ page.lower.title }}">« 前へ</a>
+                {% endif %}
+                {% if page.higher %}
+                    <a class="button next" href="{{ page.higher.permalink }}" title="{{ page.higher.title }}">次へ »</a>
+                {% endif %}
+            </nav>
+        {% endif %}
     </div>
 </div>
 {% endblock content %}

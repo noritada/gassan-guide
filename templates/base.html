@@ -12,6 +12,12 @@
                 {{ config.title }}
             {% endif %}
         </title>
+        {% if page.lower %}
+            <link rel="prev" href="{{ page.lower.permalink }}">
+        {% endif %}
+        {% if page.higher %}
+            <link rel="next" href="{{ page.higher.permalink }}">
+        {% endif %}
         <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
     </head>
 
