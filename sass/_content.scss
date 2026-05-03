@@ -33,3 +33,10 @@
     font-size: 0.8em;
     padding-left: 2em;
 }
+
+@media only screen and (max-width: 1000px) {
+    .page_content {
+        width: 100%;
+        margin-left: 0;
+    }
+}

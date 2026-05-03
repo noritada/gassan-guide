@@ -2,7 +2,38 @@
 @import "sidebar";
 @import "text";
 
+body {
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
 .page {
     display: flex;
     padding: 2em;
+}
+
+@media only screen and (max-width: 1000px) {
+    body {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+    }
+
+    h2 {
+        font-size: 1.25em;
+    }
+
+    .page {
+        flex-direction: column;
+        padding: 1em;
+    }
 }
