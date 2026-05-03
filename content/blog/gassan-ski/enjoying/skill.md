@@ -19,7 +19,7 @@ weight = 4
 ## 必要な体力
 
 月山スキー場では、移動に多少の体力が必要です。
-これについては次の節で書きます。
+これについては[後ほど](@/blog/gassan-ski/toughness/overview.md)説明します。
 
 大斜面のコブ
 https://www.instagram.com/p/C62fEB6vz6G/
