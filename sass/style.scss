@@ -1,0 +1,12 @@
+@import "sidebar";
+@import "text";
+
+.page {
+    display: flex;
+    padding: 2em;
+}
+
+.page_content {
+    width: 60%;
+    margin-left: 1em;
+}
