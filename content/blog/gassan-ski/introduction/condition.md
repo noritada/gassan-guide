@@ -1,5 +1,5 @@
 +++
-title = "雪の状況"
+title = "雪面状況"
 weight = 5
 +++
 
