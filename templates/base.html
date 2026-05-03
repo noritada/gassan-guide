@@ -3,15 +3,9 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>
-            {% if page.title %}
-                {{ page.title }} | {{ config.title }}
-            {% elif section.title %}
-                {{ section.title }} | {{ config.title }}
-            {% else %}
-                {{ config.title }}
-            {% endif %}
-        </title>
+        <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
+        <meta name="author" content="{{ config.extra.author }}">
+        <title>{% block title %}{{ config.title }}{% endblock title %}</title>
         {% if page.lower %}
             <link rel="prev" href="{{ page.lower.permalink }}">
         {% endif %}
