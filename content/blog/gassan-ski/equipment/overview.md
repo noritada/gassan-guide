@@ -1,5 +1,5 @@
 +++
-title = "装備"
+title = "装備の全体像"
 weight = 1
 +++
 
