@@ -14,6 +14,11 @@
     padding-bottom: 0.125em;
     border-left: 2px solid #ccc;
     text-underline-offset: 0.25em;
+
+    &.active {
+        border-left: 2px solid forestgreen;
+        background-color: #e5f5e0;
+    }
 }
 
 .sidebar_section_title {
