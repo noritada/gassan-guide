@@ -1,0 +1,35 @@
+.page_content {
+    width: 60%;
+    margin-left: 1em;
+}
+
+.page_content ul {
+    list-style: none;
+    padding-left: 1em;
+}
+
+.page_content li {
+    position: relative;
+    padding-left: 1.25em;
+}
+
+.page_content ul li::before {
+    display: inline;
+    position: absolute;
+    top: 0.2em;
+    left: 0;
+    content: "\25B6";
+    margin-right: 5px;
+    font-size: 0.8em;
+    color: #333;
+}
+
+.page_content li > p {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+.page_content li > p:nth-child(n + 2) {
+    font-size: 0.8em;
+    padding-left: 2em;
+}
