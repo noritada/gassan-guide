@@ -34,6 +34,10 @@ weight = 3
 
 [gassan_liner]: https://www.yamagata-airport.co.jp/cms/gassanliner/
 
+![西川町で宿などがある地区のマップ（ズームレベル12）](../gassan-ski-maps-std_12.png)
+
 ## 西川町外
 
 周辺自治体にはビジネスホテルも多数ありますので、西川町で宿がとれない場合は探してみるとよいかもしれません。
+
+![月山スキー場へのアクセスに関係する周辺域のマップ（ズームレベル10）](../gassan-ski-maps-std_10.png)

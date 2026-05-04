@@ -25,3 +25,5 @@ previous = "/blog/gassan-ski/enjoying/lift-tickets/"
 - [姥ヶ岳ゲレンデ内](@/blog/gassan-ski/toughness/tbar_lifts.md)
 
   座面のないTバーリフトを使うことになります。
+
+![月山スキー場のマップ（ズームレベル15）](../../geography/gassan-ski-maps-std_15.png)
