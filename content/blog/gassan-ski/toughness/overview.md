@@ -1,6 +1,9 @@
 +++
 title = "移動に戸惑いそうな箇所"
 weight = 1
+
+[extra]
+previous = "/blog/gassan-ski/enjoying/lift-tickets/"
 +++
 
 月山スキー場では、移動に多少の体力が必要になります。

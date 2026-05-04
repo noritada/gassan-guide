@@ -38,11 +38,19 @@
         {% endblock page_content %}
         {% if page.lower or page.higher %}
             <nav class="pagination">
-                {% if page.lower %}
-                    <a class="button prev" href="{{ page.lower.permalink }}" title="{{ page.lower.title }}">« 前へ</a>
+                {% if page.lower or page.extra.previous %}
+                    {% if page.lower %}
+                        <a class="button prev" href="{{ page.lower.permalink }}" title="{{ page.lower.title }}">« 前へ</a>
+                    {% elif page.extra.previous %}
+                        <a class="button prev" href="{{ page.extra.previous }}">« 前へ</a>
+                    {% endif %}
                 {% endif %}
-                {% if page.higher %}
-                    <a class="button next" href="{{ page.higher.permalink }}" title="{{ page.higher.title }}">次へ »</a>
+                {% if page.higher or page.extra.next %}
+                    {% if page.higher %}
+                        <a class="button next" href="{{ page.higher.permalink }}" title="{{ page.higher.title }}">次へ »</a>
+                    {% elif page.extra.next %}
+                        <a class="button next" href="{{ page.extra.next }}">次へ »</a>
+                    {% endif %}
                 {% endif %}
             </nav>
         {% endif %}

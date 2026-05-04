@@ -1,6 +1,9 @@
 +++
 title = "リフト券"
 weight = 6
+
+[extra]
+next = "/blog/gassan-ski/toughness/overview/"
 +++
 
 リフト券は1日券、午前券、午後券、回数券（7回分）、1回券などがあります。

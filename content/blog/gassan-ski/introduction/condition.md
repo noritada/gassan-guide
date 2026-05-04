@@ -1,6 +1,9 @@
 +++
 title = "雪面状況"
 weight = 5
+
+[extra]
+next = "/blog/gassan-ski/enjoying/to-enjoy/"
 +++
 
 月山スキー場は、ブナ林を覆う雪の上という性質上、圧雪は入りません。

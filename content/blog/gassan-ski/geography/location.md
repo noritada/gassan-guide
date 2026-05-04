@@ -1,6 +1,9 @@
 +++
 title = "場所"
 weight = 1
+
+[extra]
+previous = "/blog/gassan-ski/equipment/nice-to-have/"
 +++
 
 月山スキー場は **山形県** の **月山** の付近にあるスキー場です。

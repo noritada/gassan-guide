@@ -1,6 +1,9 @@
 +++
 title = "あるとよいもの"
 weight = 3
+
+[extra]
+next = "/blog/gassan-ski/geography/location/"
 +++
 
 ## チケットホルダー

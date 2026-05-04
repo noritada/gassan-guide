@@ -1,6 +1,9 @@
 +++
 title = "装備の全体像"
 weight = 1
+
+[extra]
+previous = "/blog/gassan-ski/toughness/tbar-lifts/"
 +++
 
 月山スキー場では春〜夏のスキーやスノーボードを楽しむことになるので、必要な装備が真冬とは少し異なります。

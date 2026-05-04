@@ -1,6 +1,9 @@
 +++
 title = "姥ヶ岳ゲレンデ内"
 weight = 5
+
+[extra]
+next = "/blog/gassan-ski/equipment/overview/"
 +++
 
 姥ヶ岳ゲレンデはペアリフト上駅よりもさらに上部にありますので、ゲレンデ内の移動にもペアリフトは使えません。

@@ -1,6 +1,9 @@
 +++
 title = "月山スキー場で楽しめるもの"
 weight = 2
+
+[extra]
+previous = "/blog/gassan-ski/introduction/condition/"
 +++
 
 ウィンタースポーツに求めるものは、人によって異なります。
