@@ -28,3 +28,4 @@ previous = "/enjoying/lift-tickets/"
   座面のないTバーリフトを使うことになります。
 
 ![月山スキー場のマップ（ズームレベル15）](../../geography/gassan-ski-maps-std_15.png)
+（地理院タイルに、本文に登場する地名情報を追記して掲載。）

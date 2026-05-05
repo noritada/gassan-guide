@@ -14,7 +14,10 @@ previous = "/equipment/nice-to-have/"
 周囲の「市」レベルの自治体としては、国道112号を東方向（内陸方面、山形盆地方面）へ進むと **寒河江（さがえ）市**、北西方向（海岸方面、庄内平野方面）へ向かうと **鶴岡市** があります。
 
 ![月山の位置（ズームレベル7）](../gassan-ski-maps-std_7.png)
+（地理院タイルに、本文に登場する地名情報を追記して掲載。）
 
 ![月山スキー場へのアクセスに関係する周辺域のマップ（ズームレベル10）](../gassan-ski-maps-std_10.png)
+（地理院タイルに、本文に登場する地名情報を追記して掲載。）
 
 ![月山スキー場へのアクセスに関係する周辺域の航空写真（ズームレベル10）](../gassan-ski-maps-seamlessphoto_10.png)
+（地理院タイルに、本文に登場する地名情報を追記して掲載。データソース：Landsat8画像（GSI,TSIC,GEO Grid/AIST）, Landsat8画像（courtesy of the U.S. Geological Survey）, 海底地形（GEBCO））
