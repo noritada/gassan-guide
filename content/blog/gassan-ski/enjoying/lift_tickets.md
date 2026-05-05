@@ -1,5 +1,6 @@
 +++
 title = "リフト券"
+description = "月山スキー場のリフト券について、簡単に紹介します。"
 weight = 6
 
 [extra]

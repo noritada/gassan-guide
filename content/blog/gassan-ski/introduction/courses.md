@@ -1,5 +1,6 @@
 +++
 title = "コース"
+description = "月山スキー場のコースを紹介します。"
 weight = 3
 +++
 

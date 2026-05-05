@@ -1,5 +1,6 @@
 +++
 title = "雪面状況"
+description = "月山スキー場の雪面状況について記載します。"
 weight = 5
 
 [extra]

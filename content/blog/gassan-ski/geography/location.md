@@ -1,5 +1,6 @@
 +++
 title = "場所"
+description = "月山スキー場の場所がどこかを知らない方のために説明します。"
 weight = 1
 
 [extra]
