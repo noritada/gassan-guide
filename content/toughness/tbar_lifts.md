@@ -4,7 +4,7 @@ description = "姥ヶ岳ゲレンデ内では、座面のないTバーリフト�
 weight = 5
 
 [extra]
-next = "/blog/gassan-ski/equipment/overview/"
+next = "/equipment/overview/"
 +++
 
 姥ヶ岳ゲレンデはペアリフト上駅よりもさらに上部にありますので、ゲレンデ内の移動にもペアリフトは使えません。

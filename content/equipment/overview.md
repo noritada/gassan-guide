@@ -4,14 +4,14 @@ description = "月山スキー場では春〜夏のスキーやスノーボー�
 weight = 1
 
 [extra]
-previous = "/blog/gassan-ski/toughness/tbar-lifts/"
+previous = "/toughness/tbar-lifts/"
 +++
 
 月山スキー場では春〜夏のスキーやスノーボードを楽しむことになるので、必要な装備が真冬とは少し異なります。
 また、月山スキー場ならではの、あったほうがよいものもあります。
 以下のようなものです。
 
-- [必携品](@/blog/gassan-ski/equipment/essential.md)
+- [必携品](@/equipment/essential.md)
   - スキーやスノーボードを楽しむ上で必要なもの
 
     板、ブーツ、ゴーグル、グローブ、ウェアなど。
@@ -37,7 +37,7 @@ previous = "/blog/gassan-ski/toughness/tbar-lifts/"
 
     当日の気象状況を考えながら、必要なものは持って上がるようにしましょう。
 
-- [あるとよいもの](@/blog/gassan-ski/equipment/nice_to_have.md)
+- [あるとよいもの](@/equipment/nice_to_have.md)
   - チケットホルダー
 
     紙のリフト券を係員さんに提示する必要があるので、あると便利です。なければ買えます。

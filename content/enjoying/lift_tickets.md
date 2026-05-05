@@ -4,7 +4,7 @@ description = "月山スキー場のリフト券について、簡単に紹介�
 weight = 6
 
 [extra]
-next = "/blog/gassan-ski/toughness/overview/"
+next = "/toughness/overview/"
 +++
 
 リフト券は1日券、午前券、午後券、回数券（7回分）、1回券などがあります。

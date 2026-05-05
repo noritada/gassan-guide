@@ -4,7 +4,7 @@ description = "月山スキー場で滑走する際にあるとよいものに�
 weight = 3
 
 [extra]
-next = "/blog/gassan-ski/geography/location/"
+next = "/geography/location/"
 +++
 
 ## チケットホルダー

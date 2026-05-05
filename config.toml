@@ -1,7 +1,7 @@
 # The URL the site will be built for
-base_url = "https://noritada.github.io/blog"
+base_url = "https://noritada.github.io/gassan-guide"
 
-# title =
+title = "月山ガイド"
 # description =
 
 # Whether to automatically compile all Sass files in the sass directory

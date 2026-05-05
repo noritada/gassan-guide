@@ -4,7 +4,7 @@ description = "ウィンタースポーツに求めるものは人によって�
 weight = 2
 
 [extra]
-previous = "/blog/gassan-ski/introduction/condition/"
+previous = "/introduction/condition/"
 +++
 
 ウィンタースポーツに求めるものは、人によって異なります。
