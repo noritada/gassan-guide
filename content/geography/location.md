@@ -4,7 +4,7 @@ description = "月山スキー場の場所がどこかを知らない方のた�
 weight = 1
 
 [extra]
-previous = "/equipment/nice-to-have/"
+previous = "/equipment/obsolete/"
 +++
 
 月山スキー場は **山形県** の **月山** の副峰、**姥ヶ岳** にあるスキー場です。
