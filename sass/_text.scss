@@ -3,10 +3,10 @@ body {
 }
 
 a {
-    color: forestgreen;
+    color: var(--strong-main-color);
     text-decoration: underline dotted;
 }
 
 a:hover {
-    background-color: #e5f5e0;
+    background-color: var(--weak-main-color);
 }

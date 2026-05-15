@@ -3,6 +3,14 @@
 @import "sidebar";
 @import "text";
 
+:root {
+    --faint-green: #e5f5e0;
+    --forest-green: #228b22;
+
+    --strong-main-color: var(--forest-green);
+    --weak-main-color: var(--faint-green);
+}
+
 body {
     font-size: 16px;
 }

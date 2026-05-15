@@ -16,8 +16,8 @@
     text-underline-offset: 0.25em;
 
     &.active {
-        border-left: 2px solid forestgreen;
-        background-color: #e5f5e0;
+        border-left: 2px solid var(--strong-main-color);
+        background-color: var(--weak-main-color);
     }
 }
 
