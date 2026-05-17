@@ -19,7 +19,6 @@ weight = 2
 姥沢から月山ペアリフト下駅までの道は、最初はより直線的なルートでつけられていますが、5月下旬〜6月上旬になると雪はだいぶ融け、雪の下からブナが顔を出して立ち上がり、道を阻むようになります。
 そうなるとこちらのルートは使えなくなり、わずかに遠回りとなる本来の舗装道路に沿ったルートになります。
 
-リフト駅までの登りの様子
-https://www.instagram.com/p/CsYLvlrveXh/
-https://www.instagram.com/p/3F1cAchvJ3/
-https://www.instagram.com/p/3F18ZRBvKd/
+- [リフト駅までの登りの様子の写真](https://www.instagram.com/p/CsYLvlrveXh/)
+- [リフト駅までの登りの様子の写真](https://www.instagram.com/p/3F1cAchvJ3/)
+- [リフト駅までの登りの様子の写真](https://www.instagram.com/p/3F18ZRBvKd/)

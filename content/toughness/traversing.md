@@ -8,10 +8,9 @@ weight = 3
 トラバースラインはあまり高度を落とさないようつけられていて、大抵上下に2本（あるいはもっと）あります。
 ライン上の凹み（後述）や、雪の下から出てきたブッシュを回避するために、トラバースラインにはしばしばバイパスが作られ、時間と共に変わっていきます。
 
-トラバースの様子
-https://www.instagram.com/p/C6z5HiqPp_c/
-https://www.instagram.com/p/CsYLJfgvEE3/
-https://www.instagram.com/p/3F241uBvLy/
+- [トラバースの様子の写真](https://www.instagram.com/p/C6z5HiqPp_c/)
+- [トラバースの様子の写真](https://www.instagram.com/p/CsYLJfgvEE3/)
+- [トラバースの様子の写真](https://www.instagram.com/p/3F241uBvLy/)
 
 トラバースラインは、あまり高度を落とさないよう、またスピードが出すぎないよう、通常はわずかな下り基調でつけられています。
 下り基調の場合はあまり漕がなくて済むので、そんなに疲れません。
