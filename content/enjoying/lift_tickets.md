@@ -21,3 +21,7 @@ next = "/toughness/overview/"
 - 回数券（7回券）
 
   混雑が激しく本数を稼げそうにないときはこちらのほうがお得なこともあります。
+
+正確な情報は、[スキー場の公式サイト][gassan-ski]をご覧ください。
+
+[gassan-ski]: https://gassankk.co.jp/gassanski/
